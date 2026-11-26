@@ -1,2 +1,18 @@
 # EV-InnerAbility
-GitHub Pages -> https://roclaknn.github.io/EV-InnerAbility/index.html
+GitHub Pages -> https://roclaknn.github.io/EV-InnerAbility/
+
+#### 概要
+MapleStoryのアビリティ（旧インナーアビリティ）についての確率一覧と計算機です<br>
+<pre>
+確率はKMS(韓国版)公式のものを使用します
+JMS(日本版)では非公表のため参考値です
+</pre>
+
+#### 確率表示・計算の仕様について
+出力はリセット前のオプションセットや、ベース等級の昇級を無視したものです<br>
+重複しない仕様などによって実際には表示確率より少し高くなります（1.00～1.05倍程度）<br>
+
+#### アドバンスリセットについて
+2026年10月にKMSに実装された機能のシミュレーションです<br>
+2、3行目にも低確率でレジェンダリーオプションがセットされます<br>
+JMSでは未実装であり、実装されるかも不明です<br>
